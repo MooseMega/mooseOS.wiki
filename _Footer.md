@@ -1,1 +1,1 @@
-(c) MooseMega
+(c) Moose
